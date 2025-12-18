@@ -1,0 +1,75 @@
+{
+    "captions": [
+        {
+            "id": "1",
+            "text": "The moon",
+            "startTime": 0,
+            "endTime": 0.42,
+            "visuals": [
+                {
+                    "type": "sticker",
+                    "keywords": [
+                        "moon",
+                        "space",
+                        "night"
+                    ],
+                    "url": "https://media1.giphy.com/media/expOIdCvGkwEIWz11O/giphy.gif",
+                    "start": 0,
+                    "end": 0.42,
+                    "position": "background",
+                    "opacity": 0.7,
+                    "scale": 1.5,
+                    "blur": 2
+                }
+            ]
+        }
+    ],
+    "audio": {
+        "narration": "audio.wav",
+        "music": "../shared/music/fav_music.mp3",
+        "musicVolume": 0.1,
+        "narrationVolume": 0.5,
+        "musicLoop": true
+    },
+    "styling": {
+        "text": {
+            "fontFamily": "Inter",
+            "fontSize": 72,
+            "fontWeight": "bold",
+            "color": "#FFFFFF",
+            "strokeColor": "#000000",
+            "strokeWidth": 3,
+            "textShadow": "0px 4px 12px rgba(0, 0, 0, 0.8)",
+            "position": "bottom",
+            "alignment": "center",
+            "textTransform": "uppercase"
+        },
+        "visuals": {
+            "defaultScale": 1.2,
+            "defaultOpacity": 0.7,
+            "maxWidth": 800,
+            "maxHeight": 800,
+            "fitMode": "contain"
+        },
+        "animations": {
+            "textEnter": "fadeIn",
+            "textExit": "fadeOut",
+            "visualEnter": "scaleUp",
+            "visualExit": "fadeOut",
+            "duration": 10,
+            "easing": "ease-in-out"
+        },
+        "video": {
+            "backgroundColor": "#000000",
+            "aspectRatio": "16:9"
+        }
+    },
+    "metadata": {
+        "generationId": "gen_example",
+        "templateId": "caption-visuals-v1",
+        "created": "2025-12-10T20:00:00.000Z",
+        "count": 1,
+        "duration": 0.42,
+        "hasVisuals": true
+    }
+}
